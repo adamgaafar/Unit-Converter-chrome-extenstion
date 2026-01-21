@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Unit Converter",
+    "version": "1.0",
+    "description": "Convert between different units of measurement.",
+    "action": {
+        "default_popup": "index.html"
+    },
+    "icons": {
+        "48": "icon48.png",
+        "128": "icon128.png",
+        "16": "icon16.png"
+    }
+}
